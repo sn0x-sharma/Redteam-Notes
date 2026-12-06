@@ -6,7 +6,7 @@ coverY: -6.295411690760528
 
 # HTB-AIRTOUCH
 
-<figure><img src="../../../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## Reconnaissance <a href="#reconnaissance" id="reconnaissance"></a>
 
@@ -24,7 +24,7 @@ PORT   STATE SERVICE VERSION
 
 Only SSH on TCP. That's... actually a hint that the interesting stuff is elsewhere. The TTL came back as 62 instead of the usual 63/64 you'd expect for Linux one hop away that extra -1 means we're probably talking to a container sitting behind some NAT, not the box directly.
 
-<figure><img src="../../../../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 One port on TCP isn't much to go on. Time to check UDP.
 
@@ -41,7 +41,7 @@ PORT    STATE SERVICE
 
 SNMP on 161. And it just... handed us a password in the system description. That's the box telling us: hey, start here. The sysDescr field in SNMP is just a freeform text string whoever set this up put credentials in it intentionally as the entry point.
 
-<figure><img src="../../../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../../../.gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 If you don't want to wait on nmap UDP (it's genuinely painful, like 30+ minutes), there's a faster option:
 
