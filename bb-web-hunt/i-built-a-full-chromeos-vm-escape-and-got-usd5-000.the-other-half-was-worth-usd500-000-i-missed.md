@@ -1,5 +1,8 @@
 ---
 icon: google
+cover: ../.gitbook/assets/image (685).png
+coverY: -58.53840682788051
+coverHeight: 366
 ---
 
 # I Built a Full ChromeOS VM Escape and Got $5,000.The Other Half Was Worth $500,000 I Missed !
