@@ -158,7 +158,7 @@
 
 ## BB WEB HUNT
 
-* [I Found a Full ChromeOS VM Escape and Got $5,000.The Other Half Was Worth $500,000 I Missed !](bb-web-hunt/i-found-a-full-chromeos-vm-escape-and-got-usd5-000.the-other-half-was-worth-usd500-000-i-missed.md)
+* [I Found a Full ChromeOS VM Escape In Google \&Got $5,000.The Other Half Was Worth $500,000 I Missed !](bb-web-hunt/i-found-a-full-chromeos-vm-escape-in-google-and-got-usd5-000.the-other-half-was-worth-usd500-000-i-m.md)
 * [SSRF In Mozilla Firefox](bb-web-hunt/ssrf-in-mozilla-firefox/README.md)
   * [How I Found an SSRF in Mozilla Firefox That  Compromise the Content Pipeline Behind 300M+ New Tab](bb-web-hunt/ssrf-in-mozilla-firefox/how-i-found-an-ssrf-in-mozilla-firefox-that-compromise-the-content-pipeline-behind-300m+-new-tab.md)
 * [Scan2Hash In Microsoft](bb-web-hunt/scan2hash-in-microsoft.md)
