@@ -1,13 +1,11 @@
 ---
 icon: google
-cover: ../.gitbook/assets/amw_pc (20).jpg
+cover: ../../.gitbook/assets/amw_pc (20).jpg
 coverY: 136.55761024182078
 coverHeight: 390
 ---
 
-# I Built a Full ChromeOS VM Escape and Got $5,000.The Other Half Was Worth $500,000 I Missed !
-
-
+# I Found a Full ChromeOS VM Escape In Google \&Got $5,000.The Other Half Was Worth $500,000 I Missed !
 
 Let me tell you exactly what happened here.
 
@@ -29,7 +27,7 @@ Here's the full story.
 
 ### What Are We Attacking
 
-<figure><img src="../.gitbook/assets/image (686).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (686).png" alt=""><figcaption></figcaption></figure>
 
 Before the bug, let's set the stage. ChromeOS is the host OS it runs on the hardware, owns Chrome, owns the filesystem, owns the user session. Android apps on ChromeOS don't run natively on the host. They run inside **ARCVM** Android Runtime Container VM a lightweight virtual machine managed by **crosvm**.
 
@@ -45,7 +43,7 @@ The SSBO index is guest-controlled. The array has 64 entries. You see where this
 
 ### The Bug
 
-<figure><img src="../.gitbook/assets/image (687).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (687).png" alt=""><figcaption></figcaption></figure>
 
 #### Open `vrend_shader.c`. Find `set_memory_qualifier()`.
 
@@ -81,7 +79,7 @@ The developer clearly knew the limit. The mask exists on the declaration path th
 
 ### PoC Walkthrough
 
-<figure><img src="../.gitbook/assets/image (688).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (688).png" alt=""><figcaption></figcaption></figure>
 
 Two files. `poc_full_chain.c` handles the five-stage exploitation chain. `poc_user_persist_probe.c` handles post-exploitation host filesystem enumeration, Chrome context probing, persistence.
 
@@ -212,7 +210,7 @@ Fresh fd, fresh context, simple ioctl. If that works â†’ server alive. If not â†
 
 ### Stage 1 - ASLR Bypass: Leaked Host Pointers from Uninitialized VRAM
 
-<figure><img src="../.gitbook/assets/image (689).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (689).png" alt=""><figcaption></figcaption></figure>
 
 ASLR randomizes where virglrenderer and libc load in memory on every boot. Without base addresses, ROP gadget addresses are wrong on every run. Need to leak them first.
 
@@ -286,7 +284,7 @@ The OOB write still works without ASLR bypass you can still corrupt the return a
 
 ### Stage 2 - SSBO OOB Write: Proving the Instruction Path Bypass
 
-<figure><img src="../.gitbook/assets/image (690).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (690).png" alt=""><figcaption></figcaption></figure>
 
 Systematic confirmation. Every test tells us something:
 
@@ -309,7 +307,7 @@ Byte-granularity, 32KB+ range, no server crash. Write primitive confirmed.
 
 ### Stage 3 - Canary Bypass: Writing Byte by Byte Around the Canary
 
-<figure><img src="../.gitbook/assets/image (691).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (691).png" alt=""><figcaption></figcaption></figure>
 
 Normal stack overflows hit the canary before the return address. Canary check on function return kills you before you get control. That's the whole point of stack canaries.
 
@@ -354,7 +352,7 @@ Canary intact. Return address reachable.
 
 ### Stage 4 - Host-Side Code Execution: IMM Stack Pivot
 
-<figure><img src="../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (692).png" alt=""><figcaption></figcaption></figure>
 
 Here's where it gets genuinely clever.
 
@@ -514,7 +512,7 @@ That's a shell on the host. From an Android guest. With no developer mode and no
 
 ### Stage 5 - Persistence and Post-Exploitation
 
-<figure><img src="../.gitbook/assets/image (693).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (693).png" alt=""><figcaption></figcaption></figure>
 
 After host-side execution, `poc_user_persist_probe.c` takes over.
 
@@ -641,13 +639,13 @@ Stock consumer device. No setup. Any Android app inside ARCVM can reach the DRM 
 
 ## How I Found This
 
-<figure><img src="../.gitbook/assets/image (694).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (694).png" alt=""><figcaption></figcaption></figure>
 
 Started with `vrend_shader.c` and traced how SSBO indices flow from guest shader source through parsing to the qualifier array writes. Compared declaration handling and instruction handling side by side. The mask is obvious on the declaration path. Its absence on the instruction path is obvious once you're looking at both.
 
 Then worked out what's adjacent to `ssbo_memory_qualifier[]` on the stack read the `dump_ctx` structure definition, calculated the offsets, understood what a byte-granularity write at different distances could reach.
 
-<figure><img src="../.gitbook/assets/image (696).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (696).png" alt=""><figcaption></figcaption></figure>
 
 The ASLR leak came from understanding how GPU resource allocation works and sweeping parameter combinations to find which resource types left residual host pointer data readable from the guest.
 
@@ -659,4 +657,4 @@ The 20-byte IMM entry / 8-byte ROP slot alignment problem took a while. Working 
 
 ### Google's Response and the Bounty&#x20;
 
-<figure><img src="../.gitbook/assets/image (684).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (684).png" alt=""><figcaption></figcaption></figure>
