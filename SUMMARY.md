@@ -155,6 +155,7 @@
     * [Windows Privilege Escalation](red-team-notes/exams/cpts-notes/windows-privilege-escalation.md)
     * [AV & Defense Evasion](red-team-notes/exams/cpts-notes/av-and-defense-evasion.md)
     * [Active Directory (AD)](red-team-notes/exams/cpts-notes/active-directory-ad.md)
+* [Source Code Review](red-team-notes/source-code-review.md)
 
 ## BB WEB HUNT
 
@@ -172,6 +173,7 @@
   * [Rogue Sequencer: How a Stale Auth Check Let a Dethroned Node Keep Producing Blocks](bb-web-hunt/web3-bug-bounty-reports/rogue-sequencer-how-a-stale-auth-check-let-a-dethroned-node-keep-producing-blocks.md)
 * [My 0day's](bb-web-hunt/my-0days/README.md)
   * [How I Found a 0-Day in Ghidra: Shared Project File Became a Code Execution Vector.](bb-web-hunt/my-0days/how-i-found-a-0-day-in-ghidra-shared-project-file-became-a-code-execution-vector..md)
+* [Source Code Review](bb-web-hunt/source-code-review.md)
 * [Other Research](bb-web-hunt/critical/README.md)
   * [SSRF - PII Exfil, Signup DoS, User Deletion & Email Lock](bb-web-hunt/critical/ssrf-pii-exfil-signup-dos-user-deletion-and-email-lock.md)
   * [CORS Wildcard + JWT Theft = Account Takeover on Every target.com Deployment](bb-web-hunt/critical/cors-wildcard-+-jwt-theft-account-takeover-on-every-target.com-deployment.md)
