@@ -26,6 +26,27 @@
   * [Honeypot Recognition](ai-red-teaming/reconnaissance-for-ai-targets/honeypot-recognition.md)
   * [CHEATSHEET](ai-red-teaming/reconnaissance-for-ai-targets/cheatsheet.md)
 
+## BB WEB HUNT
+
+* [GOOGLE Bugs](bb-web-hunt/google-bugs/README.md)
+  * [I Found a Full ChromeOS VM Escape In Google \&Got $5,000.The Other Half Was Worth $500,000 I Missed !](bb-web-hunt/google-bugs/i-found-a-full-chromeos-vm-escape-in-google-and-got-usd5-000.the-other-half-was-worth-usd500-000-i-m.md)
+  * [The XArray Race: How a Missing Lock Led to Kernel Privilege Escalation on ChromeOS](bb-web-hunt/google-bugs/the-xarray-race-how-a-missing-lock-led-to-kernel-privilege-escalation-on-chromeos.md)
+* [SSRF In Mozilla Firefox](bb-web-hunt/ssrf-in-mozilla-firefox/README.md)
+  * [How I Found an SSRF in Mozilla Firefox That  Compromise the Content Pipeline Behind 300M+ New Tab](bb-web-hunt/ssrf-in-mozilla-firefox/how-i-found-an-ssrf-in-mozilla-firefox-that-compromise-the-content-pipeline-behind-300m+-new-tab.md)
+* [Scan2Hash In Microsoft](bb-web-hunt/scan2hash-in-microsoft.md)
+* [Gitea2shell : Sandbox Escape to Host RCE](bb-web-hunt/gitea2shell-sandbox-escape-to-host-rce.md)
+* [RCE In PHP](bb-web-hunt/rce-in-php.md)
+* [WEB3 Bug Bounty Reports](bb-web-hunt/web3-bug-bounty-reports/README.md)
+  * [Refund Bypass via Desynced Drop State: Chained with L1 Message Processing Stall to Freeze the Bridge](bb-web-hunt/web3-bug-bounty-reports/refund-bypass-via-desynced-drop-state-chained-with-l1-message-processing-stall-to-freeze-the-bridge.md)
+  * [Unauthenticated Ghost Block Injection via SequencerSyncChannel Bypasses Signature Verification](bb-web-hunt/web3-bug-bounty-reports/unauthenticated-ghost-block-injection-via-sequencersyncchannel-bypasses-signature-verification.md)
+  * [Rogue Sequencer: How a Stale Auth Check Let a Dethroned Node Keep Producing Blocks](bb-web-hunt/web3-bug-bounty-reports/rogue-sequencer-how-a-stale-auth-check-let-a-dethroned-node-keep-producing-blocks.md)
+* [My 0day's](bb-web-hunt/my-0days/README.md)
+  * [How I Found a 0-Day in Ghidra: Shared Project File Became a Code Execution Vector.](bb-web-hunt/my-0days/how-i-found-a-0-day-in-ghidra-shared-project-file-became-a-code-execution-vector..md)
+* [Source Code Review](bb-web-hunt/source-code-review.md)
+* [Other Research](bb-web-hunt/critical/README.md)
+  * [SSRF - PII Exfil, Signup DoS, User Deletion & Email Lock](bb-web-hunt/critical/ssrf-pii-exfil-signup-dos-user-deletion-and-email-lock.md)
+  * [CORS Wildcard + JWT Theft = Account Takeover on Every target.com Deployment](bb-web-hunt/critical/cors-wildcard-+-jwt-theft-account-takeover-on-every-target.com-deployment.md)
+
 ## Red Team Notes
 
 * [AD Exploitation](red-team-notes/ad-exploitation/README.md)
@@ -118,6 +139,11 @@
     * [Delegations](red-team-notes/ad-exploitation/procedures/delegations.md)
     * [Attacks Using BloodyAD](red-team-notes/ad-exploitation/procedures/attacks-using-bloodyad.md)
     * [Kerberos Authentication](red-team-notes/ad-exploitation/procedures/kerberos-authentication.md)
+* [Game Exploitation Research](red-team-notes/game-exploitation-research/README.md)
+  * [Anti Cheat Systems, Kernel Security and the Cheat Development Ecosystem](red-team-notes/game-exploitation-research/anti-cheat-systems-kernel-security-and-the-cheat-development-ecosystem.md)
+  * [AFK Arena: Combat Engine Reverse Engineering](red-team-notes/game-exploitation-research/afk-arena-combat-engine-reverse-engineering.md)
+  * [Building a Server Authoritative Anti Cheat System: Game Anti Cheat & Client Security](red-team-notes/game-exploitation-research/building-a-server-authoritative-anti-cheat-system-game-anti-cheat-and-client-security.md)
+  * [Page 1](red-team-notes/game-exploitation-research/page-1.md)
 * [Windows Privilege Escalation](red-team-notes/windows-privilege-escalation/README.md)
   * [Potato Attacks](red-team-notes/windows-privilege-escalation/potato-attacks.md)
   * [Credential Dumping](red-team-notes/windows-privilege-escalation/credential-dumping/README.md)
@@ -155,28 +181,6 @@
     * [Windows Privilege Escalation](red-team-notes/exams/cpts-notes/windows-privilege-escalation.md)
     * [AV & Defense Evasion](red-team-notes/exams/cpts-notes/av-and-defense-evasion.md)
     * [Active Directory (AD)](red-team-notes/exams/cpts-notes/active-directory-ad.md)
-* [Source Code Review](red-team-notes/source-code-review.md)
-
-## BB WEB HUNT
-
-* [GOOGLE Bugs](bb-web-hunt/google-bugs/README.md)
-  * [I Found a Full ChromeOS VM Escape In Google \&Got $5,000.The Other Half Was Worth $500,000 I Missed !](bb-web-hunt/google-bugs/i-found-a-full-chromeos-vm-escape-in-google-and-got-usd5-000.the-other-half-was-worth-usd500-000-i-m.md)
-  * [The XArray Race: How a Missing Lock Led to Kernel Privilege Escalation on ChromeOS](bb-web-hunt/google-bugs/the-xarray-race-how-a-missing-lock-led-to-kernel-privilege-escalation-on-chromeos.md)
-* [SSRF In Mozilla Firefox](bb-web-hunt/ssrf-in-mozilla-firefox/README.md)
-  * [How I Found an SSRF in Mozilla Firefox That  Compromise the Content Pipeline Behind 300M+ New Tab](bb-web-hunt/ssrf-in-mozilla-firefox/how-i-found-an-ssrf-in-mozilla-firefox-that-compromise-the-content-pipeline-behind-300m+-new-tab.md)
-* [Scan2Hash In Microsoft](bb-web-hunt/scan2hash-in-microsoft.md)
-* [Gitea2shell : Sandbox Escape to Host RCE](bb-web-hunt/gitea2shell-sandbox-escape-to-host-rce.md)
-* [RCE In PHP](bb-web-hunt/rce-in-php.md)
-* [WEB3 Bug Bounty Reports](bb-web-hunt/web3-bug-bounty-reports/README.md)
-  * [Refund Bypass via Desynced Drop State: Chained with L1 Message Processing Stall to Freeze the Bridge](bb-web-hunt/web3-bug-bounty-reports/refund-bypass-via-desynced-drop-state-chained-with-l1-message-processing-stall-to-freeze-the-bridge.md)
-  * [Unauthenticated Ghost Block Injection via SequencerSyncChannel Bypasses Signature Verification](bb-web-hunt/web3-bug-bounty-reports/unauthenticated-ghost-block-injection-via-sequencersyncchannel-bypasses-signature-verification.md)
-  * [Rogue Sequencer: How a Stale Auth Check Let a Dethroned Node Keep Producing Blocks](bb-web-hunt/web3-bug-bounty-reports/rogue-sequencer-how-a-stale-auth-check-let-a-dethroned-node-keep-producing-blocks.md)
-* [My 0day's](bb-web-hunt/my-0days/README.md)
-  * [How I Found a 0-Day in Ghidra: Shared Project File Became a Code Execution Vector.](bb-web-hunt/my-0days/how-i-found-a-0-day-in-ghidra-shared-project-file-became-a-code-execution-vector..md)
-* [Source Code Review](bb-web-hunt/source-code-review.md)
-* [Other Research](bb-web-hunt/critical/README.md)
-  * [SSRF - PII Exfil, Signup DoS, User Deletion & Email Lock](bb-web-hunt/critical/ssrf-pii-exfil-signup-dos-user-deletion-and-email-lock.md)
-  * [CORS Wildcard + JWT Theft = Account Takeover on Every target.com Deployment](bb-web-hunt/critical/cors-wildcard-+-jwt-theft-account-takeover-on-every-target.com-deployment.md)
 
 ***
 

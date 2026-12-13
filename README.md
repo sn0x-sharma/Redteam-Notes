@@ -6,7 +6,7 @@ coverHeight: 252
 
 # About
 
-Ex-boxer turned AI Red Teamer, Exploit Dev & Web3 Security Researcher. 6 years sharpening attacker instincts, 3 years fighting IT guy who spends an _unhealthy_ amount of time breaking into things.
+Ex-boxer turned AI Red Teamer, Exploit Dev & Web3 Security Researcher. 8 years sharpening attacker instincts, 7 years fighting IT guy who spends an _unhealthy_ amount of time breaking into things. Currently focused on browser exploitation, kernel internals, and GCP security. Exploring renderer internals, challenging sandbox boundaries, and researching how vulnerabilities can escalate from a single browser tab to kernel-level compromise
 
 This isn't a boring archive it's my brain, dumped into a repo. Every Thing I do is broken down step-by-step not just the **what** but the **why**.
 
